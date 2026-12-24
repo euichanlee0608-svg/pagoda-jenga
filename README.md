@@ -4,5 +4,5 @@
 2026 메이커톤 「박물관이 살아있다」(고려대학교 메이커스페이스)에서 만든 작품의 웹 버전입니다.
 
 - 열기: https://euichanlee0608-svg.github.io/pagoda-jenga/
-- 빌드 없는 정적 사이트(three.js r128 은 `lib/` 에 포함). 영상 두 편(`intro.mp4`, `com.mp4`)은 직접 만든 3D 렌더입니다.
+- 빌드 없는 정적 사이트(three.js r128 은 `lib/` 에 포함). 탑 이야기와 무게중심 설명 영상 두 편(`intro.mp4`, `com.mp4`)을 함께 싣습니다.
 - 처음 올린 곳: `global-footnotes/pagoda-jenga/` (2026-12-22). 2026-12-24 이 저장소로 옮겼고, 옛 주소도 그대로 열립니다.
